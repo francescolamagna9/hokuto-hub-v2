@@ -1,1 +1,1 @@
-# hokuto-hub-v2
+# hokuto-hub
